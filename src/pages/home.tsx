@@ -64,7 +64,7 @@ const Home: React.FC = () => {
             urlTaskId ? (pathname.endsWith('/edit') ? 'Editing Task' : 'Viewing Task') : (pathname === '/task/new' ? 'New Task' : null)
         ].filter(Boolean).join(' | ');
 
-        document.title = filterTitle ? `${filterTitle} - EverQuint` : 'EverQuint Workspace';
+        document.title = filterTitle ? `${filterTitle} - Workday` : 'Workday Workspace';
     }, [searchQuery, selectedPriorities, selectedStatuses, globalSort, setSearchParams, urlTaskId, pathname]);
 
     // Sync modal state with URL
@@ -149,11 +149,11 @@ const Home: React.FC = () => {
                 <div className="max-w-7xl mx-auto flex items-center justify-between gap-6">
                     <div className="flex items-center gap-4">
                         <div className="w-10 h-10 bg-gradient-to-br from-indigo-600 to-blue-500 rounded-xl flex items-center justify-center text-white font-bold text-xl shadow-lg shadow-blue-500/20 transition-transform hover:scale-105 active:scale-95 cursor-pointer">
-                            E
+                            W
                         </div>
                         <div>
                             <h1 className="text-xl font-bold text-gray-900 tracking-tight leading-none">
-                                EverQuint
+                                Workday
                             </h1>
                             <div className="flex items-center gap-2 mt-1">
                                 <span className="text-[10px] font-bold text-indigo-500 uppercase tracking-widest block">

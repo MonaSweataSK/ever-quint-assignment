@@ -33,7 +33,7 @@ export const TaskForm: React.FC<TaskFormProps> = ({
   const { tasks } = useTaskStore();
   const [isEditing, setIsEditing] = useState(initialIsEditing);
   const [users, setUsers] = useState<User[]>([]);
-  
+
   // Sync with prop if it changes from outside
   useEffect(() => {
     setIsEditing(initialIsEditing);
@@ -162,11 +162,11 @@ export const TaskForm: React.FC<TaskFormProps> = ({
             {systemTags.length > 0 && (
               <div className="flex flex-wrap gap-2 mb-1">
                 {systemTags.map(tag => (
-                  <Tag 
-                    key={tag} 
-                    label={tag} 
-                    variant={getTagColorScheme(tag)} 
-                    size="sm" 
+                  <Tag
+                    key={tag}
+                    label={tag}
+                    variant={getTagColorScheme(tag)}
+                    size="sm"
                     dot
                   />
                 ))}
@@ -210,9 +210,9 @@ export const TaskForm: React.FC<TaskFormProps> = ({
     >
       <div className="space-y-6">
         {TASK_SCHEMA.map((field) => (
-          <FormField 
-            key={field.name} 
-            label={field.label} 
+          <FormField
+            key={field.name}
+            label={field.label}
             htmlFor={field.name}
             required={field.required}
             error={errors[field.name]}

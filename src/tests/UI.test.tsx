@@ -33,8 +33,8 @@ describe('UI Behavior: Task Filtering', () => {
     vi.clearAllMocks();
     vi.spyOn(taskRepo, 'getAll').mockResolvedValue(Object.values(mockTasks));
     vi.spyOn(userRepo, 'getAll').mockResolvedValue([
-      { id: '1', name: 'Ram', email: 'ram@everquint.com', createdAt: new Date(), updatedAt: new Date() },
-      { id: '2', name: 'Mona', email: 'mona@everquint.com', createdAt: new Date(), updatedAt: new Date() }
+      { id: '1', name: 'Ram', email: 'ram@workday.com', createdAt: new Date(), updatedAt: new Date() },
+      { id: '2', name: 'Mona', email: 'mona@workday.com', createdAt: new Date(), updatedAt: new Date() }
     ]);
   });
 

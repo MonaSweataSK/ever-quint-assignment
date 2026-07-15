@@ -1,12 +1,9 @@
-# 📘 EverQuint User Guide
+# 📘 Workday User Guide
 
-Welcome to EverQuint! This guide will walk you through the core flow of managing tasks, testing the data layers, and organizing your work visually.
+Welcome to Workday! This guide will walk you through the core flow of managing tasks, testing the data layers, and organizing your work visually.
 
 ### Full Application Walkthrough
 Watch the complete user flow in action below:
-
-![EverQuint Demo Walkthrough](./assets/user_flow_demo.webp)
-
 ---
 
 ## 1. The Main Workspace
@@ -40,7 +37,7 @@ Notice the URL? Deep linking means you can copy the URL (`/task/[id]`) and share
 ---
 
 ## 4. Rapid Inline Editing (Double-Click)
-EverQuint optimizes for speed. If you spot a typo while reading a task:
+Workday optimizes for speed. If you spot a typo while reading a task:
 1. Simply **double-click** anywhere on the title or description text.
 2. The entire view instantly transforms into an **Edit Form**.
 
