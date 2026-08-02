@@ -1,5 +1,4 @@
-# Workday: Task Management Assignment
-
+# Workday: Task Management
 ---
 
 [📖 **Click here for the Full Visual User Guide & App Walkthrough Demo**](./docs/guide.md)
