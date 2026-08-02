@@ -1,4 +1,4 @@
-Component writing guide to be followed
+Component writing guide
 
 each component should be independent and isolated
 
